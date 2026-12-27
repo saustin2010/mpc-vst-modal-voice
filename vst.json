@@ -3,6 +3,7 @@
   "vendor": "Émilie Gillet",
   "uid": "MIel",
   "so": "elements.so",
+  "targets": ["armv7", "aarch64"],
   "presets": "presets.json",
   "build": {
     "sources": [
